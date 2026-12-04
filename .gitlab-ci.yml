@@ -1,0 +1,6 @@
+include:
+  - project: 'root/ci-templates'
+    ref: main
+    file:
+      - 'python-base.yml'
+      - 'sast-base.yml'
